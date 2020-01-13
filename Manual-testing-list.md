@@ -8,7 +8,8 @@ For all of the following make sure all fields are populated: Name, Cost (if rele
 |-------------|---------------|------------------|-------------|
 | Thingiverse |               |                  |             |
 | Shapeways   |               |                  |             |
-| Gumroad     |               |                  |             |
+| Gumroad /l/ style     |               |                  |             |
+| Gumroad # style     |               |                  |             |
 
 * Submit a link to an intentionally wrong site.
 * Submit a Mini from a creator page.
