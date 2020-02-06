@@ -5,7 +5,8 @@ I think re-structuring tags so they each have a category (enum just like to day,
 
 Some tree examples:
 * (Category) Weapon
-** Sword
+   * Sword
+
 *** Long Sword
 *** Short Sword
 *** Dagger
