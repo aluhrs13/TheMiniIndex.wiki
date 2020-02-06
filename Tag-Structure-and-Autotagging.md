@@ -1,11 +1,12 @@
+All opinion, just writing it out to elaborate on my thought process.
+
 # Structure / Search
-I think re-structuring tags so they each have a category (enum just like to day) but can also Tag other Tags will leave us with a good hierarchy that's searchable bottom-up and top-down.
+I think re-structuring tags so they each have a category (enum just like to day, maybe with a few additions) but can also Tag other Tags will leave us with a good hierarchy that's searchable bottom-up and top-down.
 * Side thought - Should we even have class tags?
 
 ## Bottom-up
 
 ## Top-down
-
 
 # Autotagging
 There's a few "classes" of tagging that's most common across all the Minis we have today:
