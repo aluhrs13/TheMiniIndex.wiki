@@ -5,46 +5,45 @@ I think re-structuring tags so they each have a category (enum just like to day,
 
 Some tree examples:
 * (Category) Weapon
-  * Sword
+ * Sword
   * Long Sword
   * Short Sword
-
-*** Dagger
-*** Scimitar
-*** Rapier
-** Axe
-*** Greataxe
-*** Axe
-*** Throwing Axe
-** Hammer
-*** Warhammer
-*** Blacksmith Hammer
+  * Dagger
+  * Scimitar
+  * Rapier
+ * Axe
+  * Greataxe
+  * Axe
+  * Throwing Axe
+ * Hammer
+  * Warhammer
+  * Blacksmith Hammer
 * (Category) Location
-** Aquatic
-*** Ocean
-*** River
-** Underground
-*** Cavern
-*** Dungeon
+ * Aquatic
+  * Ocean
+  * River
+ * Underground
+  * Cavern
+  * Dungeon
 * (Category) Armor
-** Armored
-*** Plate
-*** Scale
-*** Chain
-** Unarmored
-** Clothed
-*** Robes
-*** Shirt
+ * Armored
+  * Plate
+  * Scale
+  * Chain
+ * Unarmored
+ * Clothed
+  * Robes
+  * Shirt
 * (Category) Class
-** Spellcaster
-*** Sorcerer
-*** Wizard
-*** Cleric
-*** Druid
-** Martial
-*** Rogue
-*** Monk
-*** Fighter
+ * Spellcaster
+  * Sorcerer
+  * Wizard
+  * Cleric
+  * Druid
+ * Martial
+  * Rogue
+  * Monk
+  * Fighter
 
 This would let us have a lot of power in two key searching methods.
 
