@@ -1,7 +1,7 @@
 As more and more people are submitting Minis to The Mini Index, we're writing down some recommendations for how to properly tag Minis. Properly tagged Minis will be approved faster and help them get found easier. If you submit a bunch of Minis at once, be aware that we try to only approve a handful per creator per day. This helps keep the front page "fresh" and doesn't flood it with a single creator.
 
 # All Minis
-All Minis should be tagged with a Use and a Genre. 
+All Minis should be tagged with a Use and a Genre. Don't tag Minis with their creator's name.
 
 ## Use
 * **Mini**- A creature, monster, player character, or other living creature.
