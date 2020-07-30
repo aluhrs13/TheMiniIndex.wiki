@@ -11,3 +11,4 @@
 
 # Other Note / TODOs
 * Probably need special tag adding UI for this. "Angel" is a section of 5e's MM and a Creature Type. Need to make it REALLY clear.
+* Are these tags on Minis, or do we just walk the TagPair hierarchy? So "SourceBook: 5e Monster Manual" > "BookSection: Angels" > "CreatureType: Deva" and then clicking "Deva" goes to a search for "Deva".
