@@ -1,4 +1,5 @@
 # Browsing a Collection
+* Collections are just tag trees
 * Collection is a "SourceBook" tag
 * Section for each "BookSection" tag (chapter, section, whatever)
 
