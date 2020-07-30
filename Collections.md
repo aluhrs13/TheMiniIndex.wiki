@@ -11,5 +11,5 @@
 * Can be done by average user by adding the "BookSection" tag
 
 # Other Note / TODOs
-* Probably need special tag adding UI for this. "Angel" is a section of 5e's MM and a Creature Type. Need to make it REALLY clear.
+* Probably need special tag adding UI for this. "Angel" is a section of 5e's MM and a Creature Type. Need to make it REALLY clear. Probably add a new field to TagPairs around traversing them too when adding a tag to ignore these so they can't be added manually
 * Are these tags on Minis, or do we just walk the TagPair hierarchy? So "SourceBook: 5e Monster Manual" > "BookSection: Angels" > "CreatureType: Deva" and then clicking "Deva" goes to a search for "Deva".
