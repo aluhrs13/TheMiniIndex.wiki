@@ -3,7 +3,7 @@ Most submitted Minis/Models will go through three phases of approval on The Mini
 # Unindexed
 When initially submitted, every model will be "Unindexed". Unindexed models do not show up in searches and only show up if you view the creator's creator page. Once a moderator has reviewed it and determined that it's acceptable for The Mini Index they'll mark it as "Pending". The criteria here is pretty lax in that the model just needs to be remotely related to the goal of the website.
 
-Unindexed models are reviewed often (multiple times a day most days) and will be marked as "Pending" with minimal review.
+Unindexed models are reviewed often (multiple times a day most days) and will be marked as "Pending" with minimal review. If someone tags an unindexed model, we may skip pending and go straight to approved.
 
 # Pending
 Once a model is marked as "Pending" two things happen differently for it:
